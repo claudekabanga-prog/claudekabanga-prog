@@ -1,4 +1,4 @@
-<h1 align="center">👨‍💻 Claude Kabanga Kazadi</h1>
+<h1 align="center">Claude Kabanga Kazadi</h1>
  
 <p align="center">Business Computing Engineering Student | AI, Data Science and Big Data</p>
  
